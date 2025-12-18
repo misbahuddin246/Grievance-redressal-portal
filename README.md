@@ -3,7 +3,7 @@
 Grievance Redressal" primarily covers the receipt and processing of complaints from citizens and consumers, a wider definition includes actions taken on any issue raised by them to avail services more effectively.
 ## 😊Authors
 
- [Samsa Programmer](https://www.github.com/samsa-programmer)
+
 
 
 # 🏆Features
@@ -100,10 +100,6 @@ If you have any feedback, please reach out to us at samsa.programmer@gmail.com
 # Hi, I'm MO Yusuf! 👋
 
 
-## 🔗 Links
-[![portfolio](https://img.shields.io/badge/my_portfolio-000?style=for-the-badge&logo=ko-fi&logoColor=white)](https://zikrapsk.netlify.app/)
-[![linkedin](https://img.shields.io/badge/linkedin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mo-yusuf-9b129524b/)
-[![twitter](https://img.shields.io/badge/twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://www.instagram.com/ishq__e__rasool_/)
 
 
 ## Other Common Github Profile Sections
@@ -203,6 +199,7 @@ Here are some related projects
 ## Admin Peofile 
 
 ![adminProfile](https://github.com/samsaprogrammer/Grievance-redressal-portal/assets/115573200/8664a963-f7b5-428b-9412-7c9fb697c055)
+
 
 
 
